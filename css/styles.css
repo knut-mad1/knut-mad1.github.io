@@ -133,6 +133,8 @@ td:first-child{font-weight:600;white-space:nowrap}
 .card h3{font-size:22px;margin-top:6px}
 .card h3 .ttl{font-size:15px;font-weight:500;color:var(--mute);margin-left:6px}
 .card p{margin:8px 0 0;font-size:14px;color:#b9c2d0}
+.card p.room{margin-top:4px;font-size:13px;color:#8e9ab0}
+.note.src{margin:-6px 0 14px}
 .divs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .div-box{border:1px solid var(--line);background:rgba(19,34,58,.6);padding:18px;border-radius:4px}
 .div-box h3{font-size:18px}
