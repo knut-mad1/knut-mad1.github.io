@@ -76,6 +76,7 @@ window.MAD_I18N_EN = {
   "파워트레인 (LV)": "Powertrain (LV)",
   "파워트레인 (HV)": "Powertrain (HV)",
   "2026 활동": "2026 season",
+  "2026 EV(엔트리 37) 출전": "Entered the 2026 EV (entry 37)",
   "자이트론 자율주행기술교육": "Xytron autonomous driving course",
   "차선 주행 등 자율주행 기술 교육 수료": "Completed training in lane following and other autonomous driving skills",
   "전국 대학생 AI 자율주행 경진대회": "National Student AI Autonomous Driving Competition",
