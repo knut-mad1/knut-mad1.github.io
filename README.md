@@ -56,7 +56,7 @@ knut-mad1.github.io/
 
 ## 4. 참고
 - 빌드 과정이나 서버가 필요 없는 정적 사이트다. 글꼴은 Google Fonts(Chakra Petch, Noto Sans KR)에서 불러온다.
-- 지원서 버튼은 모집 포스터 QR 코드의 주소(https://m.site.naver.com/2l9b0)로 연결된다. 모집 링크가 바뀌면 `index.html`에서 이 주소를 모두 바꾼다.
+- 2027 모집은 마감되어 지원서 버튼을 뺐다(이전 지원서 주소: https://m.site.naver.com/2l9b0). 다음 모집 때 `id="recruit"` 섹션 문구와 버튼, 히어로 버튼, 2027 활동 칸을 함께 바꾼다.
 
 ## 5. 검색 노출 (구글·네이버)
 - `index.html`의 `<title>`, `description`, 구조화 데이터(`application/ld+json`)에 "KNUT MAD", "MAD", "M.A.D"를 넣어 두었다.
