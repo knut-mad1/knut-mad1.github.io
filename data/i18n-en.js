@@ -7,6 +7,9 @@
 window.MAD_I18N_EN = {
   "KNUT MAD (M.A.D) | 국립한국교통대학교 자작차 동아리": "KNUT MAD (M.A.D) | Student Vehicle Club, Korea National University of Transportation",
   "소개": "About",
+  "영상": "Video",
+  "홍보 영상": "Promotional video",
+  "실내 트랙 시험부터 K-City 대회 주행까지, M.A.D의 활동을 영상으로 소개합니다.": "From indoor track tests to competition runs at K-City, a look at what M.A.D does.",
   "대회 부문": "Programs",
   "수상": "Awards",
   "팀": "Team",
