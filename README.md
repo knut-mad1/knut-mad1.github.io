@@ -57,3 +57,9 @@ knut-mad1.github.io/
 ## 4. 참고
 - 빌드 과정이나 서버가 필요 없는 정적 사이트다. 글꼴은 Google Fonts(Chakra Petch, Noto Sans KR)에서 불러온다.
 - 지원서 버튼은 모집 포스터 QR 코드의 주소(https://m.site.naver.com/2l9b0)로 연결된다. 모집 링크가 바뀌면 `index.html`에서 이 주소를 모두 바꾼다.
+
+## 5. 검색 노출 (구글·네이버)
+- `index.html`의 `<title>`, `description`, 구조화 데이터(`application/ld+json`)에 "KNUT MAD", "MAD", "M.A.D"를 넣어 두었다.
+- `robots.txt`와 `sitemap.xml`은 검색 로봇에게 수집할 페이지를 알려 주는 파일이다. 내용을 크게 바꾸면 `sitemap.xml`의 `lastmod` 날짜를 고친다.
+- 구글: [Google Search Console](https://search.google.com/search-console)에서 `URL 접두어`로 `https://knut-mad1.github.io/`를 등록한다. 소유 확인용 HTML 파일을 받아 저장소 맨 위에 올리고 확인 → `Sitemaps` 메뉴에 `sitemap.xml` 제출 → `URL 검사`에서 색인 생성 요청.
+- 네이버: [네이버 서치어드바이저](https://searchadvisor.naver.com)에서 사이트를 등록하고 같은 방식으로 소유 확인 파일을 올린 뒤 사이트맵을 제출한다.

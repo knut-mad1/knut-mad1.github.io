@@ -5,7 +5,7 @@
  * 키가 없는 문장은 영어 화면에서도 한국어로 남습니다 (사람 이름 등).
  */
 window.MAD_I18N_EN = {
-  "M.A.D | 국립한국교통대학교 자작차 동아리": "M.A.D | Student Vehicle Club, Korea National University of Transportation",
+  "KNUT MAD (M.A.D) | 국립한국교통대학교 자작차 동아리": "KNUT MAD (M.A.D) | Student Vehicle Club, Korea National University of Transportation",
   "소개": "About",
   "대회 부문": "Programs",
   "수상": "Awards",
@@ -156,5 +156,5 @@ window.MAD_I18N_EN = {
   "테크노관 110-1호": "Techno Hall 110-1",
   "주소": "Address",
   "(27469) 충청북도 충주시 대학로 50, 국립한국교통대학교 테크노관 110-1호": "Techno Hall 110-1, Korea National University of Transportation, 50 Daehak-ro, Chungju-si, Chungcheongbuk-do 27469, Republic of Korea",
-  "© 2026 M.A.D · 국립한국교통대학교 자동차공학과": "© 2026 M.A.D · Department of Automotive Engineering, Korea National University of Transportation"
+  "© 2026 KNUT MAD (M.A.D) · 국립한국교통대학교 자동차공학과": "© 2026 KNUT MAD (M.A.D) · Department of Automotive Engineering, Korea National University of Transportation"
 };

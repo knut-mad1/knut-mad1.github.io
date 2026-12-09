@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://knut-mad1.github.io/sitemap.xml
