@@ -165,9 +165,10 @@ td:first-child{font-weight:600;white-space:nowrap}
 .recruit .lead{color:#d6dce6}
 
 /* 후원 */
-.logos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,11em),1fr));gap:12px;margin-top:24px}
+.logos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,13em),1fr));gap:12px;margin-top:24px}
 .logo{background:var(--card);display:flex;align-items:center;justify-content:center;text-align:center;min-height:96px;border:1px solid var(--line);border-radius:4px;padding:16px;font:700 17px/1.25 "Chakra Petch","Noto Sans KR",sans-serif;text-decoration:none}
-.logo img{max-height:56px;width:auto}
+.logo img{max-height:44px;max-width:100%;width:auto;height:auto;object-fit:contain}
+@media(max-width:600px){.logos{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.logo{min-height:72px;padding:10px}.logo img{max-height:30px}}
 .offer{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
 .offer li{padding:12px 14px;background:var(--card);border-left:3px solid var(--blue2);border-radius:4px}
 
